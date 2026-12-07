@@ -1,8 +1,8 @@
 {
   "firstYear": 1990,
   "lastYear": 2026,
-  "liveYear": 2026,
-  "dataAsOf": 20261130,
+  "liveYear": null,
+  "dataAsOf": 20261207,
   "resultsThrough": 20261129,
-  "rankingsEstimated": false
+  "rankingsEstimated": true
 }
